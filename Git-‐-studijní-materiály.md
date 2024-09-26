@@ -15,8 +15,8 @@
 - `git config user.email váš registrační email do GitHubu`
 
 ### Nastavení vaší identifikace na domácích počítačích
-- `git config --global user.name Jméno Příjmení`
-- `git config --global user.mail vás registrační email do GitHubu`
+- `git config --global user.name "Daniel Dubský"`
+- `git config --global user.mail "daniel.dubsky@tul.cz"`
 
 ## Zrušní identifikace (pro všechny repa v počítači)
 - `git config --global --unset user.name`

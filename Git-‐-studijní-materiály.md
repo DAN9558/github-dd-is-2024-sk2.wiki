@@ -8,7 +8,7 @@
 ## Identifikace pro Git
 ### Ověření, jak je to nastaveno aktuálně
 - `git config user.name`
-- `git config user.mail`
+- `git config user.email`
 
 ### Nastavení vaší identifikace pro commity na školních počítačích
 - `git config user.name "Daniel Dubský"`
@@ -16,10 +16,10 @@
 
 ### Nastavení vaší identifikace na domácích počítačích
 - `git config --global user.name "Daniel Dubský"`
-- `git config --global user.mail "daniel.dubsky@tul.cz"`
+- `git config --global user.email "daniel.dubsky@tul.cz"`
 
 ## Zrušní identifikace (pro všechny repa v počítači)
 - `git config --global --unset user.name`
-- `git config --global --unset user.mail`
+- `git config --global --unset user.email`
 
  

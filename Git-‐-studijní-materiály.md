@@ -11,8 +11,8 @@
 - `git config user.mail`
 
 ### Nastavení vaší identifikace pro commity na školních počítačích
-- `git config user.name Jméno Příjmení`
-- `git config user.email váš registrační email do GitHubu`
+- `git config user.name "Daniel Dubský"`
+- `git config user.email váš "daniel.dubsky@tul.cz"`
 
 ### Nastavení vaší identifikace na domácích počítačích
 - `git config --global user.name "Daniel Dubský"`
